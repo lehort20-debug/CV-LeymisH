@@ -153,7 +153,7 @@ export const defaultPortfolio: PortfolioData = {
   education: [
     {
       id: 'edu-1',
-      degree: 'Técnico en Comercio Internacional y Marketing Estratégico',
+      degree: 'Técnico en Marketing Estratégico y Comercio Internacional',
       institution: 'Politècnics, Barcelona',
       period: 'Titulación Profesional',
       details: 'Especialización en marketing estratégico, análisis de mercados, posicionamiento comercial, comercio internacional y desarrollo de negocio.',
