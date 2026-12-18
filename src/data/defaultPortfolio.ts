@@ -13,7 +13,7 @@ export const defaultPortfolio: PortfolioData = {
     availability: 'available',
     availabilityText: 'Disponible · Presencial o híbrido',
     socialLinks: {
-      linkedin: 'https://www.linkedin.com/in/leymis-horta',
+      linkedin: 'https://www.linkedin.com/in/lehorta',
       email: 'lehort20@icloud.com',
     },
   },
@@ -34,6 +34,22 @@ export const defaultPortfolio: PortfolioData = {
     languages: ['Castellano (Nativo)', 'Inglés (B1)', 'Portugués (B1)'],
   },
   experience: [
+    {
+      id: 'exp-0',
+      role: 'Marketing Comercial B2B (Colaboración)',
+      company: 'United Events',
+      location: 'Barcelona, España',
+      period: '2026',
+      current: false,
+      description: 'Empresa de eventos corporativos y activaciones de marca. Lanzamiento B2B de un producto nuevo (pistas de hielo sintético) desde el departamento de marketing.',
+      achievements: [
+        'Abrí mercado en centros comerciales, agencias, ayuntamientos y hoteles con prospección multicanal: 64 % de tasa de respuesta y leads cualificados traspasados al área comercial.',
+        'Analicé la viabilidad del modelo que pedían los clientes y diseñé una alternativa con patrocinio de marcas, validada por dirección y presentada a gestoras de centros comerciales.',
+        'Recuperé clientes antiguos a partir del historial de correo y monté el reporting semanal y el cuadro de KPI del embudo B2B.',
+        'Mejoré la visibilidad del producto con SEO local (Google Business Profile, Bing Places y directorios) y la estrategia de contenidos de la página de empresa en LinkedIn.',
+      ],
+      technologies: ['Prospección B2B', 'Email marketing', 'SEO local', 'KPI y reporting', 'LinkedIn', 'Estudio de viabilidad'],
+    },
     {
       id: 'exp-1',
       role: 'Responsable comercial (Sales Manager)',
