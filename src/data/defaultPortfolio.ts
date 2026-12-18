@@ -5,7 +5,7 @@ export const defaultPortfolio: PortfolioData = {
     fullName: 'Leymis Horta Puentes',
     title: 'Marketing Estratégico y Desarrollo de Negocio',
     tagline: 'Convierto la estrategia de marketing en clientes y en relaciones que duran.',
-    bio: 'Profesional de marketing estratégico con más de 15 años en el área comercial B2B y B2C, en venta de campo, tienda e industria. Como responsable comercial, con reporte directo a dirección general, he definido la estrategia y gestionado la cartera; conozco el ciclo de venta desde dentro: captación, negociación, posventa y fidelización.\n\nUno esa experiencia con estrategia de marketing, análisis de mercado y herramientas digitales (CRM, IA, landing pages) para que la estrategia se traduzca en resultados. Formación en administración y finanzas, con visión de negocio y de rentabilidad.',
+    bio: 'Profesional de marketing estratégico con más de 15 años en el área comercial B2B y B2C, en venta de campo, tienda e industria. Como delegada comercial, con reporte directo a dirección general, he definido la estrategia y gestionado la cartera; conozco el ciclo de venta desde dentro: captación, negociación, posventa y fidelización.\n\nUno esa experiencia con estrategia de marketing, análisis de mercado y herramientas digitales (CRM, IA, landing pages) para que la estrategia se traduzca en resultados. Formación en administración y finanzas, con visión de negocio y de rentabilidad.',
     location: 'Barcelona, España',
     email: 'lehort20@icloud.com',
     phone: '613 302 129',
@@ -24,7 +24,7 @@ export const defaultPortfolio: PortfolioData = {
     { id: '4', label: 'Digital & IA', value: 'CRM + IA', description: 'Chatbots, automatización y landing pages' },
   ],
   about: {
-    story: 'Profesional de marketing estratégico con más de 15 años en el área comercial B2B y B2C, en venta de campo, tienda e industria. Como responsable comercial, con reporte directo a dirección general, he definido la estrategia y gestionado la cartera; conozco el ciclo de venta desde dentro: captación, negociación, posventa y fidelización.\n\nUno esa experiencia con estrategia de marketing, análisis de mercado y herramientas digitales (CRM, IA, landing pages) para que la estrategia se traduzca en resultados. Formación en administración y finanzas, con visión de negocio y de rentabilidad.',
+    story: 'Profesional de marketing estratégico con más de 15 años en el área comercial B2B y B2C, en venta de campo, tienda e industria. Como delegada comercial, con reporte directo a dirección general, he definido la estrategia y gestionado la cartera; conozco el ciclo de venta desde dentro: captación, negociación, posventa y fidelización.\n\nUno esa experiencia con estrategia de marketing, análisis de mercado y herramientas digitales (CRM, IA, landing pages) para que la estrategia se traduzca en resultados. Formación en administración y finanzas, con visión de negocio y de rentabilidad.',
     keyPoints: [
       'Visión de cliente y ciclo comercial completo: más de 15 años en ventas B2B y B2C conociendo de primera mano las objeciones, la negociación y los factores clave para cerrar y fidelizar cuentas.',
       'Estrategia de marketing conectada a resultados: diseño de propuestas de valor, análisis de mercado y trade marketing orientados a la rentabilidad del negocio.',
@@ -52,7 +52,7 @@ export const defaultPortfolio: PortfolioData = {
     },
     {
       id: 'exp-1',
-      role: 'Responsable comercial (Sales Manager)',
+      role: 'Delegada comercial (Area Sales Manager)',
       company: 'Sugnatur S.L.',
       location: 'Valencia, España',
       period: '2020 – 2024',
